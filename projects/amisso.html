@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amisso — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="../index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html" class="current">Projects</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="pd-hero">
+  <a href="../projects.html" class="back">← Todos los proyectos</a>
+  <div class="idx-row"><span class="tag">03 / 06 — Proyecto académico</span> Campaña con personaje</div>
+  <h1>Amisso</h1>
+  <div class="pd-meta">
+    <div><span class="lbl">Alcance</span><span class="val">Identidad de marca, ilustración de personaje, campaña 360°, packaging sustentable</span></div>
+    <div><span class="lbl">Rubro</span><span class="val">Accesorios para mascotas (marca conceptual)</span></div>
+    <div><span class="lbl">Año</span><span class="val">2023</span></div>
+  </div>
+</section>
+
+<div class="pd-cover"><img src="../images/amisso_cover.jpg" alt="Amisso — Guardianes del planeta"></div>
+
+<section class="pd-brief">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent);">El brief</div>
+  <div>
+    <p>Amisso es un proyecto conceptual: una marca de accesorios para perros hechos con materiales reciclados, que dona parte de sus ganancias a refugios. El objetivo era crear una identidad alejada de las marcas ecológicas típicas, con personalidad propia.</p>
+    <p>Desarrollé "Guardianes del planeta" — un trío de perros ilustrados con estilo stencil que sostiene toda la campaña: vía pública, packaging reutilizable, stand de expo, redes sociales y merchandising, bajo un concepto narrativo de sustentabilidad y adopción responsable.</p>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Sistema completo aplicado</div>
+  <div class="pd-film single">
+    <figure><img src="../images/amisso_full.jpg" alt="Sistema completo Amisso" style="aspect-ratio:16/9; object-position:0 5%;"><figcaption>Vía pública, packaging, stand de expo, redes y merch — "Amor a primera pata"</figcaption></figure>
+  </div>
+</section>
+
+<div class="pd-quote">
+  <div class="mark">“</div>
+  <p>Un personaje propio con storytelling detrás vale más que un logo aislado: sostiene la marca en cada pieza sin repetirse.</p>
+</div>
+
+<div class="pd-nextprev">
+  <a class="prev" href="qeb.html"><span class="lbl">← Anterior</span><span class="title">QEB Sport</span></a>
+  <a class="next" href="potenza.html"><span class="lbl">Siguiente →</span><span class="title">Potenza</span></a>
+</div>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="../about.html">About</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

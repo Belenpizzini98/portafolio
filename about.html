@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .abt-hero{padding:150px 6vw 90px; border-bottom:1px solid var(--line);}
+  .abt-hero h1{font-family:var(--serif); font-weight:500; font-size:clamp(38px,6vw,76px); line-height:1.05; max-width:900px;}
+  .abt-hero h1 .accent{color:var(--accent);}
+
+  .abt-grid{padding:90px 6vw; display:grid; grid-template-columns:0.9fr 1.5fr; gap:60px; border-bottom:1px solid var(--line);}
+  .abt-grid p{font-weight:300; font-size:17px; line-height:1.7; color:var(--ink-soft);}
+  .abt-grid p + p{margin-top:16px;}
+  .abt-grid p strong{color:var(--ink); font-weight:500;}
+  @media (max-width:800px){.abt-grid{grid-template-columns:1fr;}}
+
+  .skills{padding:90px 6vw; border-bottom:1px solid var(--line);}
+  .skills h2{font-family:var(--serif); font-weight:400; font-size:clamp(26px,3.4vw,40px); margin-bottom:44px;}
+  .skill-cols{display:grid; grid-template-columns:repeat(3,1fr); gap:40px;}
+  .skill-cols .col .lbl{font-family:var(--mono); font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); margin-bottom:16px;}
+  .skill-cols .col ul{list-style:none;}
+  .skill-cols .col li{padding:10px 0; border-top:1px solid var(--line); font-weight:300; font-size:15px;}
+  @media (max-width:800px){.skill-cols{grid-template-columns:1fr; gap:30px;}}
+
+  .approach{padding:90px 6vw 120px;}
+  .approach .lbl{font-family:var(--mono); font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent); margin-bottom:20px;}
+  .approach blockquote{font-family:var(--serif); font-weight:400; font-size:clamp(24px,3.6vw,42px); line-height:1.35; max-width:920px;}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html" class="current">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="abt-hero">
+  <div class="eyebrow">About</div>
+  <h1>Diseñadora gráfica enfocada en <span class="accent">identidad de marca</span> y su ejecución en el mundo real.</h1>
+</section>
+
+<section class="abt-grid">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; letter-spacing:0.08em; text-transform:uppercase; color:var(--accent);">Quién soy</div>
+  <div>
+    <p>Soy <strong>Belén Pizzini</strong>, diseñadora gráfica con base en Buenos Aires. Hace tres años trabajo construyendo y sosteniendo identidades de marca de forma integral — no solo el sistema visual inicial, sino su aplicación consistente en packaging, punto de venta, campaña y comunicación digital.</p>
+    <p>Actualmente lidero en solitario el área visual de una marca de indumentaria y equipamiento deportivo, donde todo el diseño de la empresa pasa por mí: desde fichas técnicas de producto hasta campañas de temporada completas. Esa experiencia me enseñó algo que aplico en cada proyecto: una marca fuerte no es un logo bonito, es un sistema que se sostiene igual de bien en una caja de cartón que en una vidriera.</p>
+    <p>Busco sumarme a un equipo de diseño donde mi trabajo llegue a más lugares y con más escala — ya sea in-house en una marca de consumo, retail o belleza, o en proyectos freelance de identidad.</p>
+  </div>
+</section>
+
+<section class="skills">
+  <h2>Cómo trabajo</h2>
+  <div class="skill-cols">
+    <div class="col">
+      <div class="lbl">Identidad</div>
+      <ul>
+        <li>Sistemas de marca desde cero</li>
+        <li>Naming support</li>
+        <li>Guías de marca / brandbooks</li>
+        <li>Rebranding</li>
+      </ul>
+    </div>
+    <div class="col">
+      <div class="lbl">Ejecución</div>
+      <ul>
+        <li>Packaging para producción real</li>
+        <li>Punto de venta y vidriera</li>
+        <li>Diseño de stand / experiencia física</li>
+        <li>Fichas técnicas de producto</li>
+      </ul>
+    </div>
+    <div class="col">
+      <div class="lbl">Comunicación</div>
+      <ul>
+        <li>Campaña y dirección de arte</li>
+        <li>Social media y paid media</li>
+        <li>Email marketing</li>
+        <li>Retoque y edición fotográfica</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="approach">
+  <div class="lbl">Mi enfoque</div>
+  <blockquote>"Una marca fuerte no se define por un solo logo bien hecho, sino por su capacidad de sostener coherencia en decenas de puntos de contacto distintos, sin perder identidad en ninguno."</blockquote>
+</section>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

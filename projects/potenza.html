@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Potenza — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="dark-page">
+
+<header class="topbar">
+  <a href="../index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html" class="current">Projects</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="pd-hero">
+  <a href="../projects.html" class="back">← Todos los proyectos</a>
+  <div class="idx-row"><span class="tag">04 / 06 — Proyecto académico</span> Rebranding industrial</div>
+  <h1>Potenza</h1>
+  <div class="pd-meta">
+    <div><span class="lbl">Alcance</span><span class="val">Rebranding, sistema tipográfico, social media, packaging y logística</span></div>
+    <div><span class="lbl">Rubro</span><span class="val">Autopartes</span></div>
+    <div><span class="lbl">Año</span><span class="val">2025</span></div>
+  </div>
+</section>
+
+<div class="pd-cover"><img src="../images/potenza_cover.jpg" alt="Potenza — rebranding autopartes"></div>
+
+<section class="pd-brief">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-soft);">El brief</div>
+  <div>
+    <p>Rebranding especulativo para Potenza Autopartes: una marca que necesitaba una identidad contundente, veloz y confiable — coherente con un rubro técnico/automotor, pero aplicable a un ecommerce moderno.</p>
+    <p>Construí el isotipo "P", el sistema tipográfico (Barlow Black Italic + Source Code, eligiendo fuerza y precisión mecánica), y lo llevé hasta el sistema logístico completo: packaging, bolsas y la camioneta de reparto.</p>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Ecommerce y logística</div>
+  <div class="pd-film single">
+    <figure><img src="../images/potenza_packaging.jpg" alt="Packaging y logística Potenza" style="aspect-ratio:16/9;"><figcaption>Packaging, bolsas y camioneta de reparto</figcaption></figure>
+  </div>
+</section>
+
+<div class="pd-quote">
+  <div class="mark">“</div>
+  <p>Una identidad industrial también necesita pensarse en logística: la marca tiene que resistir un depósito, no solo una vidriera.</p>
+</div>
+
+<div class="pd-nextprev">
+  <a class="prev" href="amisso.html"><span class="lbl">← Anterior</span><span class="title">Amisso</span></a>
+  <a class="next" href="amato.html"><span class="lbl">Siguiente →</span><span class="title">Amato</span></a>
+</div>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="../about.html">About</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

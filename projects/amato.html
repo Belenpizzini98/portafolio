@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amato — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="topbar">
+  <a href="../index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html" class="current">Projects</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="pd-hero">
+  <a href="../projects.html" class="back">← Todos los proyectos</a>
+  <div class="idx-row"><span class="tag">05 / 06 — Proyecto académico</span> Packaging FMCG</div>
+  <h1>Amato</h1>
+  <div class="pd-meta">
+    <div><span class="lbl">Alcance</span><span class="val">Naming, logotipo, sistema de packaging por línea de producto</span></div>
+    <div><span class="lbl">Rubro</span><span class="val">Chocolate artesanal — consumo masivo</span></div>
+    <div><span class="lbl">Año</span><span class="val">2023</span></div>
+  </div>
+</section>
+
+<div class="pd-cover"><img src="../images/amato_trio.jpg" alt="Amato — línea de packaging"></div>
+
+<section class="pd-brief">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent);">El brief</div>
+  <div>
+    <p>Amato necesitaba un logotipo y packaging para una línea de chocolate artesanal de alta gama, pensada para destacarse en góndola frente a marcas de consumo masivo sin perder calidez artesanal.</p>
+    <p>Diseñé el logotipo en serif clásica, y el sistema de packaging completo con información nutricional, sellos de origen y código de barras — resuelto para producción real, con variación cromática por sabor dentro de una misma línea.</p>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Sistema de packaging</div>
+  <div class="pd-film">
+    <figure><img src="../images/amato_cover.jpg" alt="Packaging frente y dorso"><figcaption>Packaging — frente y dorso, información técnica</figcaption></figure>
+    <figure><img src="../images/amato_trio.jpg" alt="Línea de sabores"><figcaption>Línea de sabores — naranja, caramelo, avellana</figcaption></figure>
+    <figure><img src="../images/amato_cover.jpg" style="object-position:0 68%;" alt="Detalle de etiqueta"><figcaption>Detalle — jerarquía de información</figcaption></figure>
+  </div>
+</section>
+
+<div class="pd-quote">
+  <div class="mark">“</div>
+  <p>Un packaging premium no es solo estética: es también información nutricional clara y un código de barras bien ubicado.</p>
+</div>
+
+<div class="pd-nextprev">
+  <a class="prev" href="potenza.html"><span class="lbl">← Anterior</span><span class="title">Potenza</span></a>
+  <a class="next" href="fibra.html"><span class="lbl">Siguiente →</span><span class="title">Fibra Fitness</span></a>
+</div>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="../about.html">About</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

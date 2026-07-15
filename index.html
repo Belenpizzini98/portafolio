@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Belén Pizzini — Diseñadora Gráfica / Branding</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .hero{
+    min-height:92svh;
+    display:flex; flex-direction:column; justify-content:center;
+    padding:150px 6vw 60px;
+    background:
+      radial-gradient(ellipse 900px 500px at 88% 10%, rgba(63,99,130,0.14), transparent),
+      var(--paper);
+    border-bottom:1px solid var(--line);
+  }
+  .hero h1{
+    font-family:var(--serif); font-weight:500;
+    font-size:clamp(42px, 7.6vw, 108px);
+    line-height:1.0; letter-spacing:-0.01em;
+    max-width:1150px;
+  }
+  .hero h1 .accent{color:var(--accent);}
+  .hero .sub{margin-top:30px; max-width:600px; font-size:18px; color:var(--ink-soft); font-weight:300;}
+  .hero .sub strong{color:var(--ink); font-weight:500;}
+  .hero-foot{display:flex; justify-content:space-between; align-items:flex-end; margin-top:70px; flex-wrap:wrap; gap:26px;}
+  .hero-tags{display:flex; gap:9px; flex-wrap:wrap;}
+  .hero-tags span{font-family:var(--mono); font-size:11px; letter-spacing:0.03em; border:1px solid var(--line); border-radius:100px; padding:7px 15px; color:var(--ink-soft);}
+
+  .intro-strip{padding:90px 6vw; display:grid; grid-template-columns:0.8fr 1.5fr; gap:50px; border-bottom:1px solid var(--line);}
+  .intro-strip p{color:var(--ink-soft); font-weight:300; font-size:17px; line-height:1.65;}
+  .intro-strip h2{font-family:var(--serif); font-weight:400; font-size:clamp(24px,3vw,34px); line-height:1.3; max-width:640px;}
+  @media (max-width:800px){.intro-strip{grid-template-columns:1fr;}}
+
+  .proj-section{padding:100px 6vw 40px;}
+  .proj-section .head{display:flex; justify-content:space-between; align-items:flex-end; margin-bottom:50px; flex-wrap:wrap; gap:20px;}
+  .proj-section h2{font-family:var(--serif); font-weight:500; font-size:clamp(30px,4.5vw,52px);}
+  .proj-section .see-all{font-family:var(--mono); font-size:11px; text-decoration:none; color:var(--accent); letter-spacing:0.04em; border-bottom:1px solid var(--accent); padding-bottom:3px;}
+
+  .grid{display:grid; grid-template-columns:repeat(3,1fr); gap:2px; background:var(--line); border:1px solid var(--line); margin-bottom:60px;}
+  .card{
+    position:relative; background:var(--paper); overflow:hidden; text-decoration:none; color:var(--ink);
+    display:block;
+  }
+  .card .imgwrap{aspect-ratio:4/5; overflow:hidden; background:var(--paper-2);}
+  .card img{width:100%; height:100%; object-fit:cover; transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .card:hover img{transform:scale(1.05);}
+  .card .meta{padding:20px 22px 26px;}
+  .card .meta .n{font-family:var(--mono); font-size:10px; color:var(--accent-soft); margin-bottom:8px; display:block;}
+  .card .meta h3{font-family:var(--serif); font-weight:500; font-size:22px;}
+  .card .meta .tag{font-family:var(--mono); font-size:10px; color:var(--ink-soft); margin-top:6px; display:block; letter-spacing:0.02em;}
+  @media (max-width:900px){.grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.grid{grid-template-columns:1fr;}}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="index.html" class="current">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="eyebrow">Portfolio — Diseño de marca / 2026</div>
+  <h1>Diseño sistemas de marca<br>que sostienen su <span class="accent">coherencia</span><br>en cada punto de contacto.</h1>
+  <p class="sub">Diseñadora gráfica con 3 años de experiencia en <strong>identidad de marca</strong>, packaging, punto de venta y campaña. Buenos Aires, Argentina.</p>
+  <div class="hero-foot">
+    <div class="hero-tags">
+      <span>Branding</span>
+      <span>Identidad visual</span>
+      <span>Packaging</span>
+      <span>Dirección de arte</span>
+      <span>Punto de venta</span>
+    </div>
+    <a href="projects.html" class="btn">Ver proyectos →</a>
+  </div>
+</section>
+
+<section class="intro-strip">
+  <div class="eyebrow" style="margin-bottom:0;">Sobre mí</div>
+  <div>
+    <h2>No diseño solo logos: diseño el sistema completo que sostiene una marca — de la identidad al punto de venta.</h2>
+    <p style="margin-top:20px;">Trabajo hace tres años liderando el área visual de las marcas en las que participo, desde la construcción de identidad desde cero hasta su ejecución en packaging, retail, campaña y comunicación digital.</p>
+    <a href="about.html" class="btn" style="margin-top:28px;">Conocé más →</a>
+  </div>
+</section>
+
+<section class="proj-section">
+  <div class="head">
+    <h2>Proyectos seleccionados</h2>
+    <a href="projects.html" class="see-all">Ver todos →</a>
+  </div>
+  <div class="grid">
+    <a class="card" href="projects/aura.html">
+      <div class="imgwrap"><img src="images/aura_packaging-08.jpg" alt="Aura Naturals"></div>
+      <div class="meta"><span class="n">01</span><h3>Aura Naturals</h3><span class="tag">Identidad de marca — Wellness</span></div>
+    </a>
+    <a class="card" href="projects/qeb.html">
+      <div class="imgwrap"><img src="images/qeb_runner.jpg" alt="QEB Sport"></div>
+      <div class="meta"><span class="n">02</span><h3>QEB Sport</h3><span class="tag">Ejecución de marca — Deporte</span></div>
+    </a>
+    <a class="card" href="projects/fibra.html">
+      <div class="imgwrap"><img src="images/fibra_stand.jpg" alt="Fibra Fitness"></div>
+      <div class="meta"><span class="n">06</span><h3>Fibra Fitness</h3><span class="tag">Diseño integral — Rol actual</span></div>
+    </a>
+  </div>
+</section>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

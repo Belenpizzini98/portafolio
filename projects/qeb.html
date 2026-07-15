@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QEB Sport — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="dark-page">
+
+<header class="topbar">
+  <a href="../index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html" class="current">Projects</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="pd-hero">
+  <a href="../projects.html" class="back">← Todos los proyectos</a>
+  <div class="idx-row"><span class="tag">02 / 06</span> Ejecución de marca — Deporte</div>
+  <h1>QEB Sport</h1>
+  <div class="pd-meta">
+    <div><span class="lbl">Alcance</span><span class="val">Identidad aplicada, diseño textil, activación de marca, punto de venta físico</span></div>
+    <div><span class="lbl">Rubro</span><span class="val">Indumentaria y equipamiento deportivo</span></div>
+    <div><span class="lbl">Año</span><span class="val">2024–2025</span></div>
+  </div>
+</section>
+
+<div class="pd-cover"><img src="../images/qeb_hero.jpg" alt="QEB Sport — portada"></div>
+
+<section class="pd-brief">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-soft);">El brief</div>
+  <div>
+    <p>QEB Sport necesitaba presencia de marca coherente para una carrera y activación en punto de venta — no un logo aislado, sino un sistema aplicable a indumentaria técnica, señalética de stand y merchandising en un evento real.</p>
+    <p>Diseñé la remera de la carrera desde el boceto digital hasta la producción por talles, y extendí la identidad a banderas, stand modular y piezas de comunicación — todo pensado para funcionar bajo el sol, en movimiento, con gente real usándolo.</p>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">La marca en el mundo real</div>
+  <div class="pd-film">
+    <figure><img src="../images/qeb_runner.jpg" alt="Corredor con remera QEB"><figcaption>La marca en movimiento — carrera Qoilaala</figcaption></figure>
+    <figure><img src="../images/qeb_activation_crop.jpg" alt="Banderas y activación"><figcaption>Activación — banderas, stand, medallero</figcaption></figure>
+    <figure class="tall"><img src="../images/qeb_full_stand.jpg" alt="Sistema de stand modular"><figcaption>Sistema de stand — Cardio, Funcional, Yoga, Fuerza</figcaption></figure>
+  </div>
+</section>
+
+<div class="pd-quote">
+  <div class="mark">“</div>
+  <p>Diseñar para un evento real significa que la marca tiene que sobrevivir al sol, al viento y al uso — no solo verse bien en una pantalla.</p>
+</div>
+
+<div class="pd-nextprev">
+  <a class="prev" href="aura.html"><span class="lbl">← Anterior</span><span class="title">Aura Naturals</span></a>
+  <a class="next" href="amisso.html"><span class="lbl">Siguiente →</span><span class="title">Amisso</span></a>
+</div>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="../about.html">About</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

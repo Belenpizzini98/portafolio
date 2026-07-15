@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fibra Fitness — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="dark-page">
+
+<header class="topbar">
+  <a href="../index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="../index.html">Home</a>
+    <a href="../about.html">About</a>
+    <a href="../projects.html" class="current">Projects</a>
+    <a href="../contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="pd-hero">
+  <a href="../projects.html" class="back">← Todos los proyectos</a>
+  <div class="idx-row"><span class="tag">06 / 06 — Rol actual</span> Diseño integral de marca</div>
+  <h1>Fibra Fitness</h1>
+  <div class="pd-meta">
+    <div><span class="lbl">Alcance</span><span class="val">Responsable única del área visual: producto, retail, ecommerce y campaña</span></div>
+    <div><span class="lbl">Rubro</span><span class="val">Indumentaria y equipamiento deportivo</span></div>
+    <div><span class="lbl">Año</span><span class="val">2024 — presente</span></div>
+  </div>
+</section>
+
+<div class="pd-cover"><img src="../images/fibra_stand.jpg" alt="Fibra Fitness — stand modular"></div>
+
+<section class="pd-brief">
+  <div class="lbl" style="font-family:var(--mono); font-size:10px; text-transform:uppercase; letter-spacing:0.08em; color:var(--accent-soft);">Mi rol</div>
+  <div>
+    <p>Soy responsable única del diseño gráfico de Fibra Fitness: todo lo visual de la marca pasa por mí, desde el desarrollo de producto hasta la comunicación de venta. Esto implica sostener consistencia de marca en decenas de puntos de contacto distintos, con públicos y objetivos diferentes en cada uno.</p>
+    <p>Diseño fichas técnicas de producto, packaging, piezas de punto de venta y vidriera, campañas de indumentaria, email marketing, banners de ecommerce y soporte completo de redes — garantizando que la marca se sienta igual de sólida en una caja de bandas elásticas que en una campaña editorial de ropa.</p>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Producto y packaging</div>
+  <div class="pd-film">
+    <figure><img src="../images/fibra_guantes.jpg" alt="Guantes de boxeo"><figcaption>Ficha de producto — guantes de boxeo Shadow</figcaption></figure>
+    <figure><img src="../images/fibra_bandas.jpg" alt="Packaging bandas de resistencia"><figcaption>Packaging — set de bandas de resistencia</figcaption></figure>
+    <figure><img src="../images/fibra_ficha.jpg" alt="Ficha técnica barra olímpica"><figcaption>Ficha técnica visual — barra olímpica 20kg</figcaption></figure>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Sistema y pensamiento de marca</div>
+  <div class="pd-film two">
+    <figure class="contain"><img src="../images/fibra_etiquetas-1.jpg" alt="Rediseño de etiquetas" style="aspect-ratio:16/10;"><figcaption>Rediseño de etiquetas — antes / después, mejora de legibilidad</figcaption></figure>
+    <figure><img src="../images/fibra_estampas-1.jpg" alt="Colección de estampas"><figcaption>Colección de estampas — línea boxeo / fitness</figcaption></figure>
+  </div>
+</section>
+
+<section class="pd-block">
+  <div class="lbl">Campaña de indumentaria — otro registro de marca</div>
+  <div class="pd-film two">
+    <figure><img src="../images/fibra_essence.jpg" alt="Campaña The Human Essence" style="aspect-ratio:3/2;"><figcaption>"The Human Essence" AW.26 — tono editorial</figcaption></figure>
+    <figure class="tall"><img src="../images/fibra_home.jpg" alt="Ecommerce Fibra Fitness"><figcaption>Ecommerce — homepage</figcaption></figure>
+  </div>
+</section>
+
+<div class="pd-quote">
+  <div class="mark">“</div>
+  <p>Una misma marca, dos tonos: potencia técnica para el equipo, calma editorial para la indumentaria. Sostener ambos registros sin perder identidad es, para mí, el verdadero trabajo de diseño de marca.</p>
+</div>
+
+<div class="pd-nextprev">
+  <a class="prev" href="amato.html"><span class="lbl">← Anterior</span><span class="title">Amato</span></a>
+  <a class="next" href="aura.html"><span class="lbl">Siguiente →</span><span class="title">Aura Naturals</span></a>
+</div>
+
+<footer id="contacto">
+  <div class="eyebrow" style="color:var(--accent-soft);">Contacto</div>
+  <h2>Trabajemos en el sistema de marca de tu próximo proyecto.</h2>
+  <a class="mail" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+  <div class="foot-grid">
+    <span>Belén Pizzini © 2026</span>
+    <span>Buenos Aires, Argentina</span>
+    <div class="foot-links">
+      <a href="../about.html">About</a>
+      <a href="../projects.html">Projects</a>
+      <a href="../contact.html">Contact</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Belén Pizzini</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Work+Sans:wght@300;400;500;600&family=Space+Mono&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+  .ct-hero{
+    min-height:88svh; display:flex; flex-direction:column; justify-content:center;
+    padding:140px 6vw 80px;
+    background:radial-gradient(ellipse 800px 500px at 85% 20%, rgba(63,99,130,0.14), transparent), var(--paper);
+  }
+  .ct-hero h1{font-family:var(--serif); font-weight:500; font-size:clamp(40px,7vw,96px); line-height:1.02; max-width:1000px;}
+  .ct-hero .mail-lg{
+    display:inline-block; margin-top:44px;
+    font-family:var(--serif); font-style:italic; font-weight:400;
+    font-size:clamp(22px,3.2vw,36px);
+    text-decoration:none; color:var(--accent);
+    border-bottom:1px solid var(--accent); padding-bottom:6px;
+  }
+  .ct-details{
+    margin-top:70px; display:flex; gap:60px; flex-wrap:wrap;
+    font-family:var(--mono); font-size:12px; letter-spacing:0.03em;
+  }
+  .ct-details div .lbl{color:var(--accent); text-transform:uppercase; letter-spacing:0.08em; margin-bottom:10px; display:block;}
+  .ct-details div .val{color:var(--ink-soft); font-family:var(--sans); font-size:15px; line-height:1.6;}
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <a href="index.html" class="brand">Belén Pizzini</a>
+  <button class="burger" onclick="document.getElementById('nav').classList.toggle('open')">Menú</button>
+  <nav id="nav">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="projects.html">Projects</a>
+    <a href="contact.html" class="current">Contact</a>
+  </nav>
+</header>
+
+<section class="ct-hero">
+  <div class="eyebrow">Contact</div>
+  <h1>¿Sumamos tu marca a la lista de proyectos?</h1>
+  <a class="mail-lg" href="mailto:hola@belenpizzini.com">hola@belenpizzini.com</a>
+
+  <div class="ct-details">
+    <div>
+      <span class="lbl">Ubicación</span>
+      <span class="val">Buenos Aires, Argentina<br>Disponible para remoto</span>
+    </div>
+    <div>
+      <span class="lbl">Disponibilidad</span>
+      <span class="val">Roles in-house<br>Proyectos freelance</span>
+    </div>
+    <div>
+      <span class="lbl">Redes</span>
+      <span class="val"><a href="#" style="text-decoration:underline;">LinkedIn</a><br><a href="#" style="text-decoration:underline;">Behance</a></span>
+    </div>
+  </div>
+</section>
+
+<footer style="padding-top:60px;">
+  <div class="foot-grid" style="border-top:none; margin-top:0;">
+    <span>Belén Pizzini © 2026</span>
+    <div class="foot-links">
+      <a href="about.html">About</a>
+      <a href="projects.html">Projects</a>
+      <a href="index.html">Home</a>
+    </div>
+  </div>
+</footer>
+
+<script>document.querySelectorAll('.burger').forEach(b=>b.onclick=()=>document.getElementById('nav').classList.toggle('open'));</script>
+</body>
+</html>
